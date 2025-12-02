@@ -1,0 +1,39 @@
+# --- Build directories ---
+Debug/
+Release/
+x64/
+x86/
+[Oo]bj/
+[Bb]in/
+build/
+
+# --- Compiled files ---
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.idb
+*.ilk
+*.obj
+*.o
+
+# --- Visual Studio user-specific files ---
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# --- IDE folders ---
+.vscode/
+.idea/
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- Logs and temp ---
+*.log
+*.tmp
